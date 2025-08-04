@@ -1,0 +1,1163 @@
+[26-Jul-2025 17:47:57 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:47:57 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:47:57 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:47:57 Europe/Berlin] Database connection established
+[26-Jul-2025 17:47:57 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:47:57 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:47:57 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+)
+
+[26-Jul-2025 17:47:57 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:47:57 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:47:57 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:47:57 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:48:18 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:48:18 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:48:18 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:48:18 Europe/Berlin] Database connection established
+[26-Jul-2025 17:48:18 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:48:18 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:48:18 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+)
+
+[26-Jul-2025 17:48:18 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:48:18 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:48:18 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:48:18 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:48:30 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:48:30 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:48:30 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:48:30 Europe/Berlin] Database connection established
+[26-Jul-2025 17:48:30 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:48:30 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:48:30 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+)
+
+[26-Jul-2025 17:48:30 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:48:30 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:48:30 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:48:30 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:48:34 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:48:34 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:48:34 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:48:34 Europe/Berlin] Database connection established
+[26-Jul-2025 17:48:34 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:48:34 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:48:34 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:48:34 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:48:34 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:48:34 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:48:34 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:48:58 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:48:58 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:48:58 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:49:00 Europe/Berlin] Database connection established
+[26-Jul-2025 17:49:00 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:49:00 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:49:00 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:49:00 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:49:00 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:49:00 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:49:00 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:49:26 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:49:26 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:49:26 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:49:26 Europe/Berlin] Database connection established
+[26-Jul-2025 17:49:26 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:49:26 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:49:26 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:49:26 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:49:26 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:49:26 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:49:26 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:49:56 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:49:56 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:49:56 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:49:56 Europe/Berlin] Database connection established
+[26-Jul-2025 17:49:56 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:49:56 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:49:56 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:49:56 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:49:56 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:49:56 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:49:56 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:50:26 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:50:26 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:50:26 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:50:26 Europe/Berlin] Database connection established
+[26-Jul-2025 17:50:26 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:50:26 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:50:26 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:50:26 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:50:26 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:50:26 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:50:26 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:50:56 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:50:56 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:50:56 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:50:56 Europe/Berlin] Database connection established
+[26-Jul-2025 17:50:56 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:50:56 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:50:56 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:50:56 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:50:56 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:50:56 Europe/Berlin] Save query: UPDATE student_answers 
+                              SET answer = :answer, updated_at = NOW() 
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:50:56 Europe/Berlin] Error saving answer: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[26-Jul-2025 17:51:26 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:51:26 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:51:26 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:51:26 Europe/Berlin] Database connection established
+[26-Jul-2025 17:51:26 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:51:26 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:51:26 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 17:51:26 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 17:51:26 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 17:51:26 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:26 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 17:51:26 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 17:51:57 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:51:57 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:51:57 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:51:57 Europe/Berlin] Database connection established
+[26-Jul-2025 17:51:57 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:51:57 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:51:57 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 17:51:57 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 17:51:57 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:51:57 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 17:52:42 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:52:42 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:52:42 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:52:42 Europe/Berlin] Database connection established
+[26-Jul-2025 17:52:42 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:52:42 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 17:52:42 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 17:52:42 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 17:52:42 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:52:42 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 17:53:02 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:53:02 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:53:02 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [q4] => B
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:53:02 Europe/Berlin] Database connection established
+[26-Jul-2025 17:53:02 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:53:02 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+    [4] => B
+)
+
+[26-Jul-2025 17:53:02 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 17:53:02 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 17:53:02 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 17:53:02 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:02 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 17:53:02 Europe/Berlin] Successfully saved answer for question 4
+[26-Jul-2025 17:53:07 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 17:53:07 Europe/Berlin] Request Method: POST
+[26-Jul-2025 17:53:07 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 3
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [q4] => B
+    [q5] => A
+    [auto_save] => 1
+)
+
+[26-Jul-2025 17:53:07 Europe/Berlin] Database connection established
+[26-Jul-2025 17:53:07 Europe/Berlin] Attempt ID: 3
+[26-Jul-2025 17:53:07 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+    [4] => B
+    [5] => A
+)
+
+[26-Jul-2025 17:53:07 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 17:53:07 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 17:53:07 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 17:53:07 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Successfully saved answer for question 4
+[26-Jul-2025 17:53:07 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 17:53:07 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 17:53:07 Europe/Berlin] Successfully saved answer for question 5
+[26-Jul-2025 18:04:48 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:04:48 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:04:48 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 2
+    [q1] => C
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:04:48 Europe/Berlin] Database connection established
+[26-Jul-2025 18:04:48 Europe/Berlin] Attempt ID: 2
+[26-Jul-2025 18:04:48 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:04:48 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+)
+
+[26-Jul-2025 18:04:48 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:04:48 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:48 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 18:04:48 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:04:53 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:04:53 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:04:53 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 2
+    [q1] => C
+    [q2] => A
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:04:53 Europe/Berlin] Database connection established
+[26-Jul-2025 18:04:53 Europe/Berlin] Attempt ID: 2
+[26-Jul-2025 18:04:53 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:04:53 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+)
+
+[26-Jul-2025 18:04:53 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:04:53 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:53 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:53 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:04:53 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:04:53 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:53 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 18:04:53 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 18:04:59 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:04:59 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:04:59 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 2
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:04:59 Europe/Berlin] Database connection established
+[26-Jul-2025 18:04:59 Europe/Berlin] Attempt ID: 2
+[26-Jul-2025 18:04:59 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+)
+
+[26-Jul-2025 18:04:59 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:04:59 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 18:04:59 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:04:59 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 18:04:59 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 18:05:01 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:05:01 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:05:01 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 2
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [q4] => B
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:05:01 Europe/Berlin] Database connection established
+[26-Jul-2025 18:05:01 Europe/Berlin] Attempt ID: 2
+[26-Jul-2025 18:05:01 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+    [4] => B
+)
+
+[26-Jul-2025 18:05:01 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:05:01 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 18:05:01 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 18:05:01 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:01 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 18:05:01 Europe/Berlin] Successfully saved answer for question 4
+[26-Jul-2025 18:05:04 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:05:04 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:05:04 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 2
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [q4] => B
+    [q5] => A
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:05:04 Europe/Berlin] Database connection established
+[26-Jul-2025 18:05:04 Europe/Berlin] Attempt ID: 2
+[26-Jul-2025 18:05:04 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+    [4] => B
+    [5] => A
+)
+
+[26-Jul-2025 18:05:04 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:05:04 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 18:05:04 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 18:05:04 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Successfully saved answer for question 4
+[26-Jul-2025 18:05:04 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:04 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 18:05:04 Europe/Berlin] Successfully saved answer for question 5
+[26-Jul-2025 18:05:06 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:05:06 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:05:06 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 2
+    [q1] => C
+    [q2] => A
+    [q3] => Paris
+    [q4] => B
+    [q5] => C
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:05:06 Europe/Berlin] Database connection established
+[26-Jul-2025 18:05:06 Europe/Berlin] Attempt ID: 2
+[26-Jul-2025 18:05:06 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Answers to save: Array
+(
+    [1] => C
+    [2] => A
+    [3] => Paris
+    [4] => B
+    [5] => C
+)
+
+[26-Jul-2025 18:05:06 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:05:06 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Successfully saved answer for question 2
+[26-Jul-2025 18:05:06 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Successfully saved answer for question 3
+[26-Jul-2025 18:05:06 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Successfully saved answer for question 4
+[26-Jul-2025 18:05:06 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:05:06 Europe/Berlin] Successfully saved answer for question 5
+[26-Jul-2025 18:07:34 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:07:34 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:07:34 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:07:34 Europe/Berlin] Database connection established
+[26-Jul-2025 18:07:34 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:07:34 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:07:34 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:07:34 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:07:34 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:07:34 Europe/Berlin] Save query: INSERT INTO student_answers 
+                              (attempt_id, question_id, answer) 
+                              VALUES 
+                              (:attempt_id, :question_id, :answer)
+[26-Jul-2025 18:07:34 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:08:00 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:08:00 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:08:00 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:08:00 Europe/Berlin] Database connection established
+[26-Jul-2025 18:08:00 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:08:00 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:08:00 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:08:00 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:08:00 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:08:00 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:08:00 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:08:30 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:08:30 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:08:30 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:08:30 Europe/Berlin] Database connection established
+[26-Jul-2025 18:08:30 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:08:30 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:08:30 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:08:30 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:08:30 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:08:30 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:08:30 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:09:00 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:09:00 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:09:00 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:09:00 Europe/Berlin] Database connection established
+[26-Jul-2025 18:09:00 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:09:00 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:09:00 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:09:00 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:09:00 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:09:00 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:09:00 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:09:30 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:09:30 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:09:30 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:09:30 Europe/Berlin] Database connection established
+[26-Jul-2025 18:09:30 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:09:30 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:09:30 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:09:30 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:09:30 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:09:30 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:09:30 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:10:00 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:10:00 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:10:00 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:10:00 Europe/Berlin] Database connection established
+[26-Jul-2025 18:10:00 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:10:00 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:10:00 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:10:00 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:10:00 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:10:00 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:10:00 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:10:30 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:10:30 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:10:30 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:10:30 Europe/Berlin] Database connection established
+[26-Jul-2025 18:10:30 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:10:30 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:10:30 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:10:30 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:10:30 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:10:30 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:10:30 Europe/Berlin] Successfully saved answer for question 1
+[26-Jul-2025 18:10:59 Europe/Berlin] 
+
+=== New Save Request ===
+[26-Jul-2025 18:10:59 Europe/Berlin] Request Method: POST
+[26-Jul-2025 18:10:59 Europe/Berlin] POST Data: Array
+(
+    [csrf_token] => 78f9007acdfa8214f4c2f383f5ac07b9b6fc31eb351aa1c206d0587e63d3f6c3
+    [attempt_id] => 4
+    [q1] => B
+    [q3] => 
+    [auto_save] => 1
+)
+
+[26-Jul-2025 18:10:59 Europe/Berlin] Database connection established
+[26-Jul-2025 18:10:59 Europe/Berlin] Attempt ID: 4
+[26-Jul-2025 18:10:59 Europe/Berlin] Verification Query: SELECT id, student_id, exam_id, is_submitted 
+              FROM student_exam_attempts 
+              WHERE id = :attempt_id AND student_id = :student_id
+[26-Jul-2025 18:10:59 Europe/Berlin] Answers to save: Array
+(
+    [1] => B
+)
+
+[26-Jul-2025 18:10:59 Europe/Berlin] Question verification query: SELECT id FROM questions 
+                      WHERE id = :question_id AND exam_id = :exam_id
+[26-Jul-2025 18:10:59 Europe/Berlin] Answer existence check: SELECT id FROM student_answers 
+                          WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:10:59 Europe/Berlin] Save query: UPDATE student_answers
+                              SET answer = :answer
+                              WHERE attempt_id = :attempt_id AND question_id = :question_id
+[26-Jul-2025 18:10:59 Europe/Berlin] Successfully saved answer for question 1
